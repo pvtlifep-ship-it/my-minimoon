@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160d35">
+    <title>For My MiniMoon 🌙</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="audio1.mpeg" type="audio/mpeg">
+    </audio>
+
+    <div id="petals"></div>
+    <div id="fireworks"></div>
+
+    <!-- BIG NEW YEAR INTRO POPUP -->
+    <div class="intro-screen" id="introScreen">
+        <div class="intro-stars">✦ ✧ ✦ ✧ ✦</div>
+        <div class="intro-moon">🌙</div>
+        <p class="intro-small">A SPECIAL NEW YEAR SURPRISE FOR</p>
+        <h1>A Little Surprise</h1>
+        <div class="intro-year">For You💗</div>
+        <h2>My MiniMoon 🌙</h2>
+        <p class="intro-message">
+            A new year, a new beginning,<br>
+            and one more year to make memories with you.
+        </p>
+        <button class="main-btn intro-btn" onclick="openWebsite()">
+            Open My Surprise ❤️
+        </button>
+        <div class="intro-hearts">💖 🌸 💗 🌹 💖</div>
+    </div>
+
+    <!-- MUSIC BUTTON -->
+    <button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+        🎵 Play Our Music
+    </button>
+
+    <!-- SECTION 1: WELCOME -->
+    <section class="hero hidden-content" id="home">
+        <div class="stars">✦　⋆　✧　⋆　✦</div>
+        <div class="moon">🌙</div>
+        <p class="small-heading">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+        <h1>HAPPY NEW YEAR MY MINOMOON </h1>
+        <h1>Special Surprise</h1>
+        <h2 class="year">just For You ❤️</h2>
+        <h2 class="name">My MiniMoon</h2>
+
+        <p class="hero-text">
+            Hey Priya... ❤️<br>
+            Before this year begins,<br>
+            I have something special for you.
+        </p>
+
+        <button class="main-btn" onclick="startSurprise()">
+            Open Your Surprise 💝
+        </button>
+        <p class="scroll-text">A little game is waiting for you ↓</p>
+    </section>
+
+    <!-- SECTION 2: LOVE QUIZ -->
+    <section class="section quiz-section hidden-content" id="quiz">
+        <div class="section-tag">LET'S PLAY A LITTLE GAME 💗</div>
+        <h2>How Well Do You Know Us?</h2>
+        <p class="subtext">Answer these little questions to unlock your surprises!</p>
+
+        <div class="quiz-card">
+            <div class="quiz-top">
+                <span id="questionNumber">QUESTION 1 / 6</span>
+                <span>🌙❤️</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="quizProgress"></div>
+            </div>
+
+            <div class="question-emoji" id="questionEmoji">🌸</div>
+            <h3 id="questionText">When did we first meet?</h3>
+            <div class="options" id="options"></div>
+            <p id="quizFeedback" class="quiz-feedback"></p>
+        </div>
+
+        <p class="quiz-note">Don't worry, my love. You can try again! 🥰</p>
+    </section>
+
+    <!-- QUIZ SUCCESS POPUP -->
+    <div class="quiz-popup" id="quizPopup">
+        <div class="quiz-popup-card">
+            <div class="popup-emoji" id="popupEmoji">💖</div>
+            <h2 id="popupTitle">Correct Answer!</h2>
+            <p id="popupMessage"></p>
+            <button class="main-btn" onclick="continueQuiz()" id="quizNextBtn">
+                Next Question ❤️
+            </button>
+        </div>
+    </div>
+
+    <!-- WRONG ANSWER POPUP -->
+    <div class="quiz-popup" id="wrongPopup">
+        <div class="quiz-popup-card">
+            <div class="popup-emoji">😜</div>
+            <h2>Oops, My MiniMoon!</h2>
+            <p id="wrongMessage">Wrong answer! Try again.</p>
+            <button class="main-btn" onclick="closeWrongPopup()">
+                Let Me Try Again 💗
+            </button>
+        </div>
+    </div>
+
+    <!-- SECTION 3: OUR STORY -->
+    <section class="section story hidden-content" id="story">
+        <div class="section-tag">OUR LITTLE WORLD 💗</div>
+        <h2>Some dates are just unforgettable...</h2>
+
+        <div class="story-card">
+            <div class="story-emoji">🌧️❤️</div>
+            <h3>26 August — Our First Meeting</h3>
+            <p>
+                Sawan ka woh khoobsurat mausam...
+                Aur woh din jab maine tumse pehli baar baat
+                kiya tha. mujhe pata nahi tha ki ye mulaqat meri zindagi ki
+                itni pyaari yaad ban jayegi.
+            </p>
+            <p class="handwriting">
+                That day became one of my favourite memories. ❤️
+            </p>
+        </div>
+
+        <div class="story-card birthday">
+            <div class="story-emoji">🎂🎀</div>
+            <h3>25 May — The Day My Favourite Person Was Born</h3>
+            <p>
+                Is duniya mein bahut log hain,
+                lekin tum jaisi MiniMoon sirf ek hi hai.
+                Thank you for being born, Priya.
+            </p>
+        </div>
+
+        <div class="story-card">
+            <div class="story-emoji">🌙</div>
+            <h3>My MiniMoon</h3>
+            <p>
+                Tumhara chhota sa cute sa world,
+                tumhari smile aur tumhari pyaari si baatein...
+                Mere liye bahut special hain.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 4: HER UNIVERSE -->
+    <section class="section universe hidden-content" id="universe">
+        <div class="section-tag">MADE OF YOUR FAVOURITES ✨</div>
+        <h2>Welcome To Priya's Universe</h2>
+        <p class="subtext">A little world made just for you!</p>
+
+        <div class="favourite-grid">
+            <div class="fav-card">
+                <div>🍜</div>
+                <h3>Maggi Queen</h3>
+                <p>Ek bowl Maggi aur tumhari cute si smile. Perfect combination!</p>
+            </div>
+            <div class="fav-card">
+                <div>💃</div>
+                <h3>Dance Star</h3>
+                <p>Keep dancing, keep shining. Tumhara dance tumhari khushi hai!</p>
+            </div>
+            <div class="fav-card">
+                <div>🌙</div>
+                <h3>My MiniMoon</h3>
+                <p>Chhoti si height, cute si personality aur ek bahut bada place in my heart.</p>
+            </div>
+            <div class="fav-card">
+                <div>🩺</div>
+                <h3>Future Doctor</h3>
+                <p>NEET ka sapna ek din zaroor poora hoga. I believe in you!</p>
+            </div>
+        </div>
+
+        <div class="special-note">
+            <h3>One Secret 🤫</h3>
+            <p>
+                Tumhari height chahe chhoti ho,
+                lekin mere liye tumhari jagah duniya se bhi badi hai. ❤️
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 5: MAHADEV BLESSINGS -->
+    <section class="section mahadev hidden-content" id="blessings">
+        <div class="trishul">🔱</div>
+        <div class="section-tag">HAR HAR MAHADEV 🕉️</div>
+        <h2>Dear Mahadev...</h2>
+
+        <div class="blessing-card">
+            <p class="blessing-text">Hey Mahadev! 🙏</p>
+            <p>
+                Meri MiniMoon ke chehre par hamesha muskaan banaye rakhna.
+                Uske har dard ko door karna aur uske har sapne ko
+                poora karne ki himmat dena.
+            </p>
+            <p>
+                Woh NEET ke liye bahut mehnat kar rahi hai.
+                Uski mehnat ko safalta mein badal dena.
+                Jab woh thak jaaye toh use himmat dena,
+                jab woh dare toh use vishwas dena.
+            </p>
+            <p>
+                Uske parents ko hamesha khush aur swasth rakhna.
+                Aur uske jeevan mein sukh, shanti aur khushiyan bhar dena.
+            </p>
+            <h3>ॐ नमः शिवाय 🕉️</h3>
+            <p class="handwriting">
+                May Mahadev always protect my little moon. 🌙
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 6: PHOTO GALLERY -->
+    <section class="section memories hidden-content" id="memories">
+        <div class="section-tag">OUR PRECIOUS MEMORIES 📸</div>
+        <h2>A Few Pieces Of My Happiness</h2>
+        <p class="subtext">Every picture has a little story...</p>
+
+        <div class="gallery">
+            <div class="photo-card">
+                <img src="photo1.jpeg" alt="Priya memory">
+                <p>My Beautiful Girl ❤️</p>
+            </div>
+            <div class="photo-card">
+                <img src="photo2.jpeg" alt="Priya smile">
+                <p>That Beautiful Smile 🌸</p>
+            </div>
+            <div class="photo-card">
+                <img src="photo3.jpeg" alt="Priya">
+                <p>My Dancing Star 💃</p>
+            </div>
+            <div class="photo-card">
+                <img src="photo4.jpeg" alt="Our memory">
+                <p>Our Little World 🌙</p>
+            </div>
+        </div>
+
+        <p class="handwriting gallery-note">
+            I wish to create thousands of beautiful memories with you. 💞
+        </p>
+    </section>
+
+    <!-- SECTION 7: LOVE LETTER -->
+    <section class="section letter hidden-content" id="letter">
+        <div class="section-tag">JUST FOR YOU, MY LOVE 💌</div>
+        <h2>A Little Letter From My Heart</h2>
+
+        <div class="letter-card">
+            <h3>Dear Priya, My MiniMoon ❤️</h3>
+            <p>
+                Pata hai, main shayad har baar apni feelings
+                achhe se express nahi kar pata...
+                Lekin tum mere liye bahut special ho.
+            </p>
+            <p>
+                Naye saal mein main chahta hoon ki tum apne
+                har sapne ko poora karo. Apni padhai par focus
+                karo, khud par bharosa rakho aur kabhi
+                apni smile mat khona.
+            </p>
+            <p>
+                Kabhi NEET ki tension ho, kabhi padhai se thak jao,
+                toh yaad rakhna ki tum akeli nahi ho.
+                Main tumhe support karne ke liye hamesha
+                tumhare saath khada rehna chahta hoon.
+            </p>
+            <p>
+                Mujhe tumhari chhoti-chhoti baatein,
+                tumhari masti, tumhara dance,
+                tumhari Maggi aur tumhari smile sab pasand hai.
+            </p>
+            <p>
+                I don't want a perfect year.
+                I just want a year full of your happiness,
+                your success and beautiful memories.
+            </p>
+            <h3 class="sign">
+                Forever yours,<br>
+                Your Akash ❤️
+            </h3>
+        </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section class="final-section hidden-content" id="final">
+        <div class="final-heart">💖</div>
+        <h1>One Last Surprise!</h1>
+        <p class="final-name">My MiniMoon 🌙</p>
+        <h2>2027 Is Your Year, Priya!</h2>
+        <p>
+            May your dreams come true,<br>
+            May your smile never fade,<br>
+            May Mahadev always bless you. 🔱
+        </p>
+        <button class="main-btn" onclick="finalSurprise()">
+            Click For Magic 🎆
+        </button>
+        <h2 id="finalMessage"></h2>
+        <p class="copyright">
+            Made with endless love ❤️<br>
+            Just for Priya, my MiniMoon.
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
