@@ -24,7 +24,7 @@ const questions = [
     {
         question: "When is your birthday, MiniMoon?",
         emoji: "🎂",
-        options: ["3 July", "25 May", "26 August", "1 January"],
+        options: ["3 July", "15 May", "26 August", "1 January"],
         answer: 1,
         message: "Of course! The birthday of my favourite person. 🎂❤️"
     },
