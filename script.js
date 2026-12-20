@@ -17,7 +17,7 @@ const questions = [
     {
         question: "What did Akash give you when you first met?",
         emoji: "🌹",
-        options: ["Chocolate", "Teddy Bear", "A Rose", "A Ring"],
+        options: ["Dress", "Teddy Bear", "A Ring", "A neckless"],
         answer: 2,
         message: "A rose for my favourite girl! 🌹"
     },
