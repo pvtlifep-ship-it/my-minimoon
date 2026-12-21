@@ -19,7 +19,7 @@ const questions = [
         emoji: "🌹",
         options: ["Dress", "Teddy Bear", "A Ring", "A neckless"],
         answer: 2,
-        message: "A rose for my favourite girl! 🌹"
+        message: "A ring for my favourite girl! 💍"
     },
     {
         question: "When is your birthday, MiniMoon?",
